@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 460" width="1120" height="460" role="img" aria-label="Sharpe distribution">
+<rect width="1120" height="460" fill="#0c0e11"/>
+<text x="60.0" y="40.0" font-family="'IBM Plex Sans', ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="19" font-weight="600" fill="#e7ecf2" text-anchor="start">The winner of the search is worse than luck</text>
+<text x="60.0" y="63.0" font-family="'IBM Plex Sans', ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13" font-weight="400" fill="#8b95a1" text-anchor="start">annualised Sharpe of every rule in the search, with the winner and the no-skill benchmark</text>
+<rect x="106.4" y="378.8" width="20.9" height="5.2" fill="#8b95a1" opacity="0.55"/>
+<rect x="152.7" y="378.8" width="20.9" height="5.2" fill="#8b95a1" opacity="0.55"/>
+<rect x="175.9" y="368.3" width="20.9" height="15.7" fill="#8b95a1" opacity="0.55"/>
+<rect x="199.1" y="368.3" width="20.9" height="15.7" fill="#8b95a1" opacity="0.55"/>
+<rect x="222.3" y="336.9" width="20.9" height="47.1" fill="#8b95a1" opacity="0.55"/>
+<rect x="245.5" y="331.6" width="20.9" height="52.4" fill="#8b95a1" opacity="0.55"/>
+<rect x="268.6" y="300.2" width="20.9" height="83.8" fill="#8b95a1" opacity="0.55"/>
+<rect x="291.8" y="289.7" width="20.9" height="94.3" fill="#8b95a1" opacity="0.55"/>
+<rect x="315.0" y="279.3" width="20.9" height="104.7" fill="#8b95a1" opacity="0.55"/>
+<rect x="338.2" y="274.0" width="20.9" height="110.0" fill="#8b95a1" opacity="0.55"/>
+<rect x="361.4" y="295.0" width="20.9" height="89.0" fill="#8b95a1" opacity="0.55"/>
+<rect x="384.5" y="258.3" width="20.9" height="125.7" fill="#8b95a1" opacity="0.55"/>
+<rect x="407.7" y="242.6" width="20.9" height="141.4" fill="#8b95a1" opacity="0.55"/>
+<rect x="430.9" y="247.9" width="20.9" height="136.1" fill="#8b95a1" opacity="0.55"/>
+<rect x="454.1" y="232.1" width="20.9" height="151.9" fill="#8b95a1" opacity="0.55"/>
+<rect x="477.3" y="253.1" width="20.9" height="130.9" fill="#8b95a1" opacity="0.55"/>
+<rect x="500.5" y="153.6" width="20.9" height="230.4" fill="#8b95a1" opacity="0.55"/>
+<rect x="523.6" y="200.7" width="20.9" height="183.3" fill="#8b95a1" opacity="0.55"/>
+<rect x="546.8" y="237.4" width="20.9" height="146.6" fill="#8b95a1" opacity="0.55"/>
+<rect x="570.0" y="158.8" width="20.9" height="225.2" fill="#8b95a1" opacity="0.55"/>
+<rect x="593.2" y="96.0" width="20.9" height="288.0" fill="#8b95a1" opacity="0.55"/>
+<rect x="616.4" y="116.9" width="20.9" height="267.1" fill="#8b95a1" opacity="0.55"/>
+<rect x="639.5" y="169.3" width="20.9" height="214.7" fill="#8b95a1" opacity="0.55"/>
+<rect x="662.7" y="174.5" width="20.9" height="209.5" fill="#8b95a1" opacity="0.55"/>
+<rect x="685.9" y="200.7" width="20.9" height="183.3" fill="#8b95a1" opacity="0.55"/>
+<rect x="709.1" y="206.0" width="20.9" height="178.0" fill="#8b95a1" opacity="0.55"/>
+<rect x="732.3" y="211.2" width="20.9" height="172.8" fill="#8b95a1" opacity="0.55"/>
+<rect x="755.5" y="226.9" width="20.9" height="157.1" fill="#8b95a1" opacity="0.55"/>
+<rect x="778.6" y="295.0" width="20.9" height="89.0" fill="#8b95a1" opacity="0.55"/>
+<rect x="801.8" y="310.7" width="20.9" height="73.3" fill="#8b95a1" opacity="0.55"/>
+<rect x="825.0" y="357.8" width="20.9" height="26.2" fill="#8b95a1" opacity="0.55"/>
+<rect x="848.2" y="289.7" width="20.9" height="94.3" fill="#8b95a1" opacity="0.55"/>
+<rect x="871.4" y="326.4" width="20.9" height="57.6" fill="#8b95a1" opacity="0.55"/>
+<rect x="894.5" y="352.6" width="20.9" height="31.4" fill="#8b95a1" opacity="0.55"/>
+<rect x="917.7" y="363.1" width="20.9" height="20.9" fill="#8b95a1" opacity="0.55"/>
+<rect x="940.9" y="373.5" width="20.9" height="10.5" fill="#8b95a1" opacity="0.55"/>
+<line x1="982.0" y1="88" x2="982.0" y2="384" stroke="#d4697f" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="988.0" y="74.0" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="400" fill="#d4697f" text-anchor="start">no-skill benchmark 0.80</text>
+<line x1="947.5" y1="88" x2="947.5" y2="384" stroke="#4d8fc4" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="953.5" y="94.0" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="400" fill="#4d8fc4" text-anchor="start">search winner 0.75</text>
+<line x1="60" y1="384" x2="1080" y2="384" stroke="#232a33" stroke-width="1"/>
+<text x="129.9" y="406.0" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#8b95a1" text-anchor="middle">-0.5</text>
+<text x="456.4" y="406.0" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#8b95a1" text-anchor="middle">0.0</text>
+<text x="782.9" y="406.0" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="400" fill="#8b95a1" text-anchor="middle">0.5</text>
+<text x="60.0" y="434.0" font-family="'IBM Plex Sans', ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="12" font-weight="400" fill="#8b95a1" text-anchor="start">The best of 796 rules lands to the left of where the best of 796 coin tosses would. The search found nothing.</text>
+</svg>

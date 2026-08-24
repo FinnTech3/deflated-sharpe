@@ -29,7 +29,7 @@ differential test.
 from __future__ import annotations
 
 import math
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from itertools import combinations
 
 from .stats import sharpe
@@ -41,6 +41,11 @@ class PboResult:
     logits: list[float]             # one relative-rank logit per split
     n_splits: int
     n_strategies: int
+    # The in-sample winner's own Sharpe, in sample and then out of sample, one
+    # pair per split. The gap between the two, high in sample and scattered
+    # around zero out of sample, is the picture of overfitting.
+    is_best_sharpe: list[float] = field(default_factory=list)
+    oos_best_sharpe: list[float] = field(default_factory=list)
 
     @property
     def median_logit(self) -> float:
@@ -115,9 +120,10 @@ def probability_of_overfitting(
 
     half = n_blocks // 2
     logits: list[float] = []
+    is_best_sharpe: list[float] = []
+    oos_best_sharpe: list[float] = []
     overfit = 0
     for chosen in combinations(range(n_blocks), half):
-        chosen_set = set(chosen)
         is_count = sum(moments[b][0] for b in chosen)
         oos_count = total[0] - is_count
         is_sharpe, oos_sharpe = [], []
@@ -130,6 +136,8 @@ def probability_of_overfitting(
             )
 
         best = max(range(n_strategies), key=lambda s: is_sharpe[s])
+        is_best_sharpe.append(is_sharpe[best])
+        oos_best_sharpe.append(oos_sharpe[best])
         rank = _relative_rank(oos_sharpe, best)
         rank = min(max(rank, 1.0 / (n_strategies + 1)), n_strategies / (n_strategies + 1))
         logit = math.log(rank / (1.0 - rank))
@@ -142,6 +150,8 @@ def probability_of_overfitting(
         logits=logits,
         n_splits=len(logits),
         n_strategies=n_strategies,
+        is_best_sharpe=is_best_sharpe,
+        oos_best_sharpe=oos_best_sharpe,
     )
 
 
